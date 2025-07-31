@@ -23,6 +23,11 @@ const buttonVariants = cva(
         online: "bg-online text-online-foreground hover:bg-online/90 shadow-lg hover:shadow-xl",
         offline: "bg-offline text-offline-foreground hover:bg-offline/80",
         mobile: "bg-primary text-primary-foreground hover:bg-primary/90 shadow-lg hover:shadow-xl rounded-xl font-bold",
+        food: "bg-food text-white hover:bg-food/90 shadow-lg hover:shadow-xl",
+        grocery: "bg-grocery text-white hover:bg-grocery/90 shadow-lg hover:shadow-xl",
+        pharmacy: "bg-pharmacy text-white hover:bg-pharmacy/90 shadow-lg hover:shadow-xl",
+        courier: "bg-courier text-white hover:bg-courier/90 shadow-lg hover:shadow-xl",
+        services: "bg-services text-white hover:bg-services/90 shadow-lg hover:shadow-xl",
       },
       size: {
         default: "h-11 px-6 py-3",

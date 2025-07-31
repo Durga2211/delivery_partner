@@ -1,13 +1,13 @@
-import { Home, Package, MapPin, Wallet, HelpCircle } from "lucide-react";
+import { Home, Package, MapPin, Wallet, HelpCircle, Grid3X3 } from "lucide-react";
 import { useLocation, useNavigate } from "react-router-dom";
 import { cn } from "@/lib/utils";
 
 const navItems = [
   { icon: Home, label: "Home", path: "/" },
+  { icon: Grid3X3, label: "Services", path: "/services" },
   { icon: Package, label: "Orders", path: "/orders" },
   { icon: MapPin, label: "Map", path: "/map" },
   { icon: Wallet, label: "Earnings", path: "/earnings" },
-  { icon: HelpCircle, label: "Support", path: "/support" },
 ];
 
 export const BottomNav = () => {

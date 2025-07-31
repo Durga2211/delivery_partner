@@ -8,7 +8,7 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    --background: 248 250 252;
+    --background: 250 250 255;
     --foreground: 15 23 42;
 
     --card: 255 255 255;
@@ -17,50 +17,58 @@ All colors MUST be HSL.
     --popover: 255 255 255;
     --popover-foreground: 15 23 42;
 
-    --primary: 219 78% 58%;
+    --primary: 266 91% 58%;
     --primary-foreground: 255 255 255;
-    --primary-glow: 219 78% 68%;
+    --primary-glow: 266 91% 68%;
 
-    --secondary: 241 245 249;
+    --secondary: 245 245 250;
     --secondary-foreground: 51 65 85;
 
     --muted: 248 250 252;
     --muted-foreground: 100 116 139;
 
-    --accent: 241 245 249;
+    --accent: 245 245 250;
     --accent-foreground: 51 65 85;
 
-    --success: 142 76% 36%;
+    --success: 120 100% 35%;
     --success-foreground: 255 255 255;
-    --success-glow: 142 76% 46%;
+    --success-glow: 120 100% 45%;
 
-    --warning: 38 92% 50%;
+    --warning: 35 100% 55%;
     --warning-foreground: 255 255 255;
 
-    --destructive: 0 84% 60%;
+    --destructive: 350 89% 60%;
     --destructive-foreground: 255 255 255;
 
-    --border: 226 232 240;
-    --input: 226 232 240;
-    --ring: 219 78% 58%;
+    --border: 225 227 235;
+    --input: 225 227 235;
+    --ring: 266 91% 58%;
 
-    /* Delivery app specific colors */
-    --online: 142 76% 36%;
+    /* Super app specific colors */
+    --online: 120 100% 35%;
     --online-foreground: 255 255 255;
-    --offline: 239 68% 68%;
+    --offline: 210 214 220;
     --offline-foreground: 71 85 105;
-    --earning: 142 76% 36%;
-    --pending: 38 92% 50%;
+    --earning: 120 100% 35%;
+    --pending: 35 100% 55%;
+    
+    /* Service category colors */
+    --food: 14 100% 57%;
+    --grocery: 120 60% 50%;
+    --pharmacy: 0 84% 60%;
+    --courier: 266 91% 58%;
+    --services: 195 100% 50%;
     
     /* Gradients */
-    --gradient-primary: linear-gradient(135deg, hsl(219 78% 58%), hsl(219 78% 68%));
-    --gradient-success: linear-gradient(135deg, hsl(142 76% 36%), hsl(142 76% 46%));
-    --gradient-card: linear-gradient(145deg, hsl(255 255 255 / 0.1), hsl(255 255 255 / 0.05));
+    --gradient-primary: linear-gradient(135deg, hsl(266 91% 58%), hsl(266 91% 68%));
+    --gradient-success: linear-gradient(135deg, hsl(120 100% 35%), hsl(120 100% 45%));
+    --gradient-card: linear-gradient(145deg, hsl(255 255 255 / 0.9), hsl(255 255 255 / 0.7));
+    --gradient-hero: linear-gradient(135deg, hsl(266 91% 58%), hsl(195 100% 50%));
     
     /* Shadows */
-    --shadow-card: 0 4px 6px -1px hsl(0 0% 0% / 0.1), 0 2px 4px -2px hsl(0 0% 0% / 0.1);
-    --shadow-button: 0 2px 4px hsl(0 0% 0% / 0.1);
-    --shadow-floating: 0 10px 25px hsl(0 0% 0% / 0.15);
+    --shadow-card: 0 4px 20px hsl(0 0% 0% / 0.08);
+    --shadow-button: 0 4px 12px hsl(0 0% 0% / 0.15);
+    --shadow-floating: 0 12px 32px hsl(0 0% 0% / 0.12);
 
     --radius: 0.5rem;
 
@@ -91,9 +99,9 @@ All colors MUST be HSL.
     --popover: 30 41 59;
     --popover-foreground: 248 250 252;
 
-    --primary: 219 78% 58%;
+    --primary: 266 91% 68%;
     --primary-foreground: 255 255 255;
-    --primary-glow: 219 78% 68%;
+    --primary-glow: 266 91% 78%;
 
     --secondary: 51 65 85;
     --secondary-foreground: 226 232 240;
@@ -104,37 +112,45 @@ All colors MUST be HSL.
     --accent: 51 65 85;
     --accent-foreground: 226 232 240;
 
-    --success: 142 76% 46%;
+    --success: 120 100% 45%;
     --success-foreground: 255 255 255;
-    --success-glow: 142 76% 56%;
+    --success-glow: 120 100% 55%;
 
-    --warning: 38 92% 60%;
+    --warning: 35 100% 65%;
     --warning-foreground: 255 255 255;
 
-    --destructive: 0 84% 70%;
+    --destructive: 350 89% 70%;
     --destructive-foreground: 255 255 255;
 
     --border: 51 65 85;
     --input: 51 65 85;
-    --ring: 219 78% 58%;
+    --ring: 266 91% 68%;
 
-    /* Delivery app specific colors - dark mode */
-    --online: 142 76% 46%;
+    /* Super app specific colors - dark mode */
+    --online: 120 100% 45%;
     --online-foreground: 255 255 255;
     --offline: 100 116 139;
     --offline-foreground: 203 213 225;
-    --earning: 142 76% 46%;
-    --pending: 38 92% 60%;
+    --earning: 120 100% 45%;
+    --pending: 35 100% 65%;
+    
+    /* Service category colors - dark mode */
+    --food: 14 100% 67%;
+    --grocery: 120 60% 60%;
+    --pharmacy: 0 84% 70%;
+    --courier: 266 91% 68%;
+    --services: 195 100% 60%;
     
     /* Dark mode gradients */
-    --gradient-primary: linear-gradient(135deg, hsl(219 78% 58%), hsl(219 78% 68%));
-    --gradient-success: linear-gradient(135deg, hsl(142 76% 46%), hsl(142 76% 56%));
-    --gradient-card: linear-gradient(145deg, hsl(30 41 59 / 0.5), hsl(51 65 85 / 0.2));
+    --gradient-primary: linear-gradient(135deg, hsl(266 91% 68%), hsl(266 91% 78%));
+    --gradient-success: linear-gradient(135deg, hsl(120 100% 45%), hsl(120 100% 55%));
+    --gradient-card: linear-gradient(145deg, hsl(30 41 59 / 0.8), hsl(51 65 85 / 0.4));
+    --gradient-hero: linear-gradient(135deg, hsl(266 91% 68%), hsl(195 100% 60%));
     
     /* Dark mode shadows */
-    --shadow-card: 0 4px 6px -1px hsl(0 0% 0% / 0.3), 0 2px 4px -2px hsl(0 0% 0% / 0.2);
-    --shadow-button: 0 2px 4px hsl(0 0% 0% / 0.3);
-    --shadow-floating: 0 10px 25px hsl(0 0% 0% / 0.4);
+    --shadow-card: 0 4px 20px hsl(0 0% 0% / 0.25);
+    --shadow-button: 0 4px 12px hsl(0 0% 0% / 0.3);
+    --shadow-floating: 0 12px 32px hsl(0 0% 0% / 0.4);
     --sidebar-background: 240 5.9% 10%;
     --sidebar-foreground: 240 4.8% 95.9%;
     --sidebar-primary: 224.3 76.3% 48%;
